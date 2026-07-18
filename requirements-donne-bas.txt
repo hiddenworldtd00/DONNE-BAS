@@ -1,0 +1,6 @@
+# DONNE-BAS v1.0
+
+# Bibliothèques nécessaires
+pycryptodome>=3.19.0
+colorama>=0.4.6
+tqdm>=4.66.1
